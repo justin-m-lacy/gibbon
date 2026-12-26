@@ -1,19 +1,18 @@
-import { Assets } from 'pixi.js';
-import { DisplayObject, Container, Point, Application, Ticker, Rectangle } from 'pixi.js';
-import { LayerManager, LayerOptions } from './layerManager';
-import { Engine } from './engine';
-import { Actor } from './core/actor';
-import { Camera } from './components/camera';
-import { Group } from './core/group';
-import { Library } from './library';
-import { Tween } from 'tweedle.js';
-import { tweenOf } from './utils/tweens';
-import { contains } from './utils/array-utils';
 import EventEmitter from 'eventemitter3';
-import type { IUpdater } from './engine';
-import { EngineEvent } from './events/engine-events';
-import { Constructor } from './utils/types';
+import { Application, Assets, Container, DisplayObject, Ticker } from 'pixi.js';
+import { Tween } from 'tweedle.js';
+import { Camera } from './components/camera';
+import { Actor } from './core/actor';
+import { Group } from './core/group';
 import { IPoint } from './data/geom';
+import type { IUpdater } from './engine';
+import { Engine } from './engine';
+import { EngineEvent } from './events/engine-events';
+import { LayerManager, LayerOptions } from './layer-manager';
+import { Library } from './library';
+import { contains } from './utils/array-utils';
+import { tweenOf } from './utils/tweens';
+import { Constructor } from './utils/types';
 
 /**
  * Extendable Game class.

@@ -1,11 +1,11 @@
-import { Point, DisplayObject, Container, utils, DisplayObjectEvents } from 'pixi.js';
-import type { Group } from './group';
-import { Game } from '../game';
-import { Component } from './component';
-import { Constructor } from '../utils/types';
-import { Transform } from './transform';
-import { EngineEvent } from '../events/engine-events';
 import type { IPoint } from '@/data/geom';
+import { Container, DisplayObject, DisplayObjectEvents, Point, utils } from 'pixi.js';
+import { EngineEvent } from '../events/engine-events';
+import { Game } from '../game';
+import { Constructor } from '../utils/types';
+import { Component } from './component';
+import type { Group } from './group';
+import { Transform } from './transform';
 
 
 export type ComponentKey = Component | Constructor<Component>;
@@ -30,7 +30,7 @@ export class Actor<T extends DisplayObject = DisplayObject, G extends Game = Gam
 	readonly id: number;
 
 	/**
-	 * @property {Game} game
+	 * @property game
 	 */
 	get game() { return Game.current as G; }
 
@@ -266,12 +266,7 @@ export class Actor<T extends DisplayObject = DisplayObject, G extends Game = Gam
 	 * @returns
 	 */
 	on(evt: string, func: utils.EventEmitter.ListenerFn, context?: any) {
-		if (this.clip != null) {
-			return this.clip.on(evt, func, context);
-		}
-		else {
-			return this.emitter.on(evt, func, context);
-		}
+		return this.emitter.on(evt, func, context);
 	}
 
 	/**

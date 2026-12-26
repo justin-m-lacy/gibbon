@@ -27,7 +27,7 @@
   "license": "MIT",
   "dependencies": {
     "eventemitter3": "^5.0.1",
-    "pixi.js": "~7.4.0",
+    "pixi.js": "^8.24.0",
     "tweedle.js": "^2.1.0"
   },
   "devDependencies": {
@@ -36,6 +36,6 @@
     "jest": "28.0",
     "rimraf": "^3.0.2",
     "ts-jest": "^28.0.8",
-    "typescript": "^5.3.3"
+    "typescript": "^7.1.2"
   }
 }
